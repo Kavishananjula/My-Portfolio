@@ -7,8 +7,11 @@ Kavishan Anjula's personal portfolio website — built with React, TypeScript, V
 ### Home
 ![Home page](.github/screenshots/home.jpg)
 
-### Projects
-![Projects section](.github/screenshots/projects.jpg)
+### Latest / Web Projects
+![Latest web project](.github/screenshots/web-projects.jpg)
+
+### Mobile App Projects
+![Mobile app projects](.github/screenshots/mobile-projects.jpg)
 
 ## Tech Stack
 
