@@ -45,4 +45,4 @@ if (!move_uploaded_file($tmp, $dest)) {
 }
 
 $base = rtrim(str_replace('/api', '', dirname($_SERVER['SCRIPT_NAME'])), '/');
-echo json_encode(['url' => ($base === '' ? '' : $base) . '/uploads/' . $name]);
+echo json_encode(['url' => ($base === '' ? '' : $base) . '/public/uploads/' . $name]);

@@ -1,0 +1,631 @@
+{
+  "hero": {
+    "name": "Kavishan Anjula",
+    "roles": [
+      "Mobile App Developer",
+      "Web Developer"
+    ],
+    "photoUrl": "/legacy-assets/profile-cutout.png"
+  },
+  "myProjects": [
+    {
+      "id": "sunway-holidays",
+      "category": "web",
+      "badgeLabel": "TOURISM • DESTINATION MANAGEMENT PLATFORM",
+      "title": "Sunway Holidays – Sri Lanka & Maldives Destination Management Platform",
+      "shortTitle": "Sunway Holidays",
+      "subtitle": "Sri Lanka & Maldives Travel Operator (Est. 1992)",
+      "desc": "A comprehensive travel and destination management platform designed for one of Sri Lanka’s trusted tour operators (established since 1992), showcasing curated holiday experiences across Sri Lanka and the Maldives.",
+      "desc2": "Engineered with a focus on modern UI/UX, mobile responsiveness, interactive inquiry workflows, and a full-featured admin CMS including a customer portal, custom itinerary viewer, PDF invoice generation, and online payment integration.",
+      "features": [
+        "Responsive Design",
+        "SEO Optimized",
+        "Tailor-Made Tour & Inquiry Integration",
+        "Customer Portal & Payment Gateway",
+        "Full Admin CMS & PDF Invoicing"
+      ],
+      "techs": [
+        {
+          "name": "HTML5",
+          "dotColor": "bg-[#E34F26]",
+          "pillBg": "bg-orange-50 border-orange-200/70"
+        },
+        {
+          "name": "CSS3 / LESS",
+          "dotColor": "bg-[#1572B6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "JavaScript",
+          "dotColor": "bg-[#EAB308]",
+          "pillBg": "bg-yellow-50 border-yellow-200/70"
+        },
+        {
+          "name": "PHP",
+          "dotColor": "bg-[#777BB4]",
+          "pillBg": "bg-indigo-50 border-indigo-200/70"
+        },
+        {
+          "name": "Laravel 10",
+          "dotColor": "bg-[#FF2D20]",
+          "pillBg": "bg-red-50 border-red-200/70"
+        },
+        {
+          "name": "MySQL",
+          "dotColor": "bg-[#00758F]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        }
+      ],
+      "heroHeadline": "Curated Sri Lanka & Maldives Journeys",
+      "heroSubheadline": "SUNWAY HOLIDAYS · EST. 1992",
+      "miniAccentTitle": "Tailor-Made Tours",
+      "bannerImg": "/legacy-assets/tea-hills.jpg",
+      "scenicImg": "/legacy-assets/srilanka-beach-palms.jpg",
+      "liveDesktopImg": "/legacy-assets/sunway-desktop.png",
+      "liveTallImg": "/legacy-assets/sunway-mobile.png",
+      "liveMobileImg": "/legacy-assets/sunway-mobile.png",
+      "liveUrl": "https://sunwayholidays.lk/",
+      "codeUrl": "https://github.com",
+      "framework": "Laravel 10"
+    },
+    {
+      "id": "sri-lanka-luxurious-holidays",
+      "category": "web",
+      "badgeLabel": "TOURISM • LUXURY TRAVEL PLATFORM",
+      "title": "Sri Lanka Luxurious Holidays – Premium Travel Experience Platform",
+      "shortTitle": "Sri Lanka Luxurious Holidays",
+      "subtitle": "Custom Luxury Travel & Bespoke Holidays",
+      "desc": "A custom-built luxury travel and tourism platform designed to showcase exclusive holiday experiences across Sri Lanka and the Maldives.",
+      "desc2": "Developed with a focus on elegant UI/UX, responsive layouts, smooth navigation, an interactive wishlist system, and a custom PHP-powered CMS & inquiry backend for international travelers.",
+      "features": [
+        "Responsive Design",
+        "SEO Optimized (Dynamic Sitemap, Schema Markup & Canonical URLs)",
+        "Custom Admin CMS & Content Management",
+        "Interactive Wishlist & Custom Trip Booking/Inquiry Integration (with WhatsApp)"
+      ],
+      "techs": [
+        {
+          "name": "HTML5",
+          "dotColor": "bg-[#E34F26]",
+          "pillBg": "bg-orange-50 border-orange-200/70"
+        },
+        {
+          "name": "CSS3",
+          "dotColor": "bg-[#1572B6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "JavaScript",
+          "dotColor": "bg-[#EAB308]",
+          "pillBg": "bg-yellow-50 border-yellow-200/70"
+        },
+        {
+          "name": "PHP",
+          "dotColor": "bg-[#777BB4]",
+          "pillBg": "bg-indigo-50 border-indigo-200/70"
+        },
+        {
+          "name": "SQLite (Custom CMS)",
+          "dotColor": "bg-[#2563EB]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        }
+      ],
+      "heroHeadline": "Discover Sri Lanka",
+      "heroSubheadline": "UNFORGETTABLE HOLIDAYS",
+      "miniAccentTitle": "Bespoke Tours",
+      "bannerImg": "/legacy-assets/sigiriya-hero.jpg",
+      "scenicImg": "/legacy-assets/srilanka-beach-palms.jpg",
+      "liveDesktopImg": "/legacy-assets/ceylonluxe-desktop.jpg",
+      "liveUrl": "https://srilankaluxuriousholidays.com/",
+      "codeUrl": "https://github.com",
+      "framework": "Custom PHP CMS"
+    },
+    {
+      "id": "grand-ocean-park",
+      "category": "web",
+      "badgeLabel": "HOSPITALITY · LUXURY DINING & EVENTS PLATFORM",
+      "title": "Grand Ocean Park – Fine Dining, Café & Event Experience Platform",
+      "shortTitle": "Grand Ocean Park",
+      "subtitle": "Fine Dining, Café & Event Spaces · Negombo",
+      "desc": "A luxury hospitality and dining platform designed to showcase fine dining, café, buffet, bar, private dining, and grand event experiences at Grand Ocean Park in Negombo, Sri Lanka.",
+      "desc2": "Developed with refined UI/UX, responsive layouts, scroll-driven animations, and a custom PHP & MySQL CMS and admin dashboard.",
+      "features": [
+        "Responsive Design",
+        "SEO Optimized",
+        "Table Reservation & Event Booking",
+        "Custom CMS & Admin Panel"
+      ],
+      "techs": [
+        {
+          "name": "HTML5",
+          "dotColor": "bg-[#E34F26]",
+          "pillBg": "bg-orange-50 border-orange-200/70"
+        },
+        {
+          "name": "CSS3",
+          "dotColor": "bg-[#1572B6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "JavaScript",
+          "dotColor": "bg-[#EAB308]",
+          "pillBg": "bg-yellow-50 border-yellow-200/70"
+        },
+        {
+          "name": "PHP",
+          "dotColor": "bg-[#777BB4]",
+          "pillBg": "bg-indigo-50 border-indigo-200/70"
+        },
+        {
+          "name": "MySQL",
+          "dotColor": "bg-[#00758F]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        }
+      ],
+      "heroHeadline": "Fine Dining & Grand Events",
+      "heroSubheadline": "GRAND OCEAN PARK · NEGOMBO",
+      "miniAccentTitle": "Private Dining & Events",
+      "bannerImg": "/legacy-assets/srilanka-beach-palms.jpg",
+      "scenicImg": "/legacy-assets/tea-hills.jpg",
+      "liveDesktopImg": "/legacy-assets/grandocean-desktop.png",
+      "liveTallImg": "/legacy-assets/grandocean-scroll.png",
+      "liveMobileImg": "/legacy-assets/grandocean-scroll.png",
+      "liveUrl": "https://grandoceanpark.lk/",
+      "codeUrl": "https://github.com",
+      "framework": "Custom PHP CMS"
+    },
+    {
+      "id": "isuru-eats-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "IsuruEats",
+      "titleAccentPrefix": "Isuru",
+      "subtitle": "Sri Lankan Food Delivery App",
+      "shortSubtitle": "Food Delivery App",
+      "desc": "A mobile food delivery application that connects users with local restaurants and street food vendors across Sri Lanka.",
+      "features": [
+        "Restaurant & food browsing",
+        "Smart delivery management",
+        "Secure online payments (Card)",
+        "Real-time order tracking",
+        "User & vendor management",
+        "Admin dashboard"
+      ],
+      "techs": [
+        {
+          "name": "React Native",
+          "dotColor": "bg-[#00D8FF]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "Expo",
+          "dotColor": "bg-[#0f172a]",
+          "pillBg": "bg-slate-100 border-slate-200/80"
+        },
+        {
+          "name": "SQLite (Offline)",
+          "dotColor": "bg-[#2563EB]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Firebase (Optional)",
+          "dotColor": "bg-[#F59E0B]",
+          "pillBg": "bg-amber-50 border-amber-200/70"
+        }
+      ],
+      "heroHeadline": "Sri Lankan Street Food",
+      "heroSubheadline": "Delivered to You!!",
+      "miniAccentTitle": "Track Order",
+      "bannerImg": "/legacy-assets/isuru-food.jpg",
+      "scenicImg": "/legacy-assets/isuru-food.jpg",
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com",
+      "appIconKey": "utensils",
+      "accentGradient": "from-[#FB923C] to-[#EA580C]",
+      "accentText": "text-[#F97316]",
+      "mobileTags": [
+        "Kottu",
+        "Hoppers",
+        "Roti",
+        "Short Eats"
+      ],
+      "mobilePopularTitle": "Negombo Food Hub",
+      "mobileTrackTitle": "Track Order",
+      "mobileStatusText": "Your Order is on the Way!"
+    },
+    {
+      "id": "bioenhance-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "BioEnhance",
+      "titleAccentPrefix": "Bio",
+      "subtitle": "Billing & Inventory Mobile App",
+      "shortSubtitle": "Billing & Inventory App",
+      "desc": "An offline-first Android application built for natural product sales, stock tracking, and instant invoice generation.",
+      "features": [
+        "Offline SQLite storage",
+        "Instant PDF invoicing",
+        "Inventory stock alerts",
+        "PBKDF2 encrypted login",
+        "Daily sales reports",
+        "Customer ledger tracking"
+      ],
+      "techs": [
+        {
+          "name": "React Native",
+          "dotColor": "bg-[#00D8FF]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "SQLite (Offline)",
+          "dotColor": "bg-[#2563EB]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "PBKDF2 Auth",
+          "dotColor": "bg-[#7C3AED]",
+          "pillBg": "bg-purple-50 border-purple-200/70"
+        },
+        {
+          "name": "Expo",
+          "dotColor": "bg-[#0f172a]",
+          "pillBg": "bg-slate-100 border-slate-200/80"
+        }
+      ],
+      "heroHeadline": "Offline Billing & Stock",
+      "heroSubheadline": "Fast Inventory Sync",
+      "miniAccentTitle": "Live Invoice",
+      "bannerImg": "/legacy-assets/bioenhance-roots.jpg",
+      "scenicImg": "/legacy-assets/tea-hills.jpg",
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com",
+      "appIconKey": "leaf",
+      "accentGradient": "from-[#22C55E] to-[#15803D]",
+      "accentText": "text-[#16A34A]",
+      "mobileTags": [
+        "Invoices",
+        "Stock",
+        "Sales",
+        "Reports"
+      ],
+      "mobilePopularTitle": "Organic Turmeric Kit",
+      "mobileTrackTitle": "Invoice Summary",
+      "mobileStatusText": "Invoice Synced Offline!"
+    },
+    {
+      "id": "travel-booking-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "Travel Booking",
+      "titleAccentPrefix": "Travel",
+      "subtitle": "Tours & Hotel Reservation App",
+      "shortSubtitle": "Tour & Travel App",
+      "desc": "A cross-platform Sri Lanka travel companion app enabling seamless tour discovery, hotel bookings, and live itineraries.",
+      "features": [
+        "Explore curated Sri Lanka tours",
+        "Instant hotel room booking",
+        "Interactive trip planner",
+        "Live booking notifications",
+        "Multi-currency estimator",
+        "Offline itinerary access"
+      ],
+      "techs": [
+        {
+          "name": "Flutter",
+          "dotColor": "bg-[#00B5F8]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "Dart",
+          "dotColor": "bg-[#0175C2]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Firebase",
+          "dotColor": "bg-[#F59E0B]",
+          "pillBg": "bg-amber-50 border-amber-200/70"
+        },
+        {
+          "name": "Google Maps",
+          "dotColor": "bg-[#16A34A]",
+          "pillBg": "bg-emerald-50 border-emerald-200/70"
+        }
+      ],
+      "heroHeadline": "Explore Sri Lanka Tours",
+      "heroSubheadline": "Book Hotels Easily",
+      "miniAccentTitle": "Trip Itinerary",
+      "bannerImg": "/legacy-assets/srilanka-beach-palms.jpg",
+      "scenicImg": "/legacy-assets/sigiriya-hero.jpg",
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com",
+      "appIconKey": "plane",
+      "accentGradient": "from-[#38BDF8] to-[#0284C7]",
+      "accentText": "text-[#0284C7]",
+      "mobileTags": [
+        "Tours",
+        "Hotels",
+        "Beaches",
+        "Packages"
+      ],
+      "mobilePopularTitle": "Mirissa Coastal Escape",
+      "mobileTrackTitle": "Trip Itinerary",
+      "mobileStatusText": "Booking Confirmed!"
+    },
+    {
+      "id": "doctor-tea-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "Doctor Tea",
+      "titleAccentPrefix": "Doctor",
+      "subtitle": "Smart Plant Disease Detection",
+      "shortSubtitle": "Plant Disease Detection",
+      "desc": "AI-powered mobile diagnostic assistant helping Sri Lankan tea planters detect leaf diseases in seconds via camera scan.",
+      "features": [
+        "Camera leaf disease scan",
+        "TensorFlow Lite AI model",
+        "Instant treatment remedies",
+        "Offline plantation mode",
+        "Yield health history logs",
+        "Sinhala & English guides"
+      ],
+      "techs": [
+        {
+          "name": "Flutter",
+          "dotColor": "bg-[#00B5F8]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "TensorFlow Lite",
+          "dotColor": "bg-[#FF6F00]",
+          "pillBg": "bg-orange-50 border-orange-200/70"
+        },
+        {
+          "name": "Python API",
+          "dotColor": "bg-[#3776AB]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Firebase",
+          "dotColor": "bg-[#F59E0B]",
+          "pillBg": "bg-amber-50 border-amber-200/70"
+        }
+      ],
+      "heroHeadline": "Scan Tea Leaves Fast",
+      "heroSubheadline": "AI Crop Diagnostics",
+      "miniAccentTitle": "Scan Result",
+      "bannerImg": "/legacy-assets/tea-hills.jpg",
+      "scenicImg": "/legacy-assets/tea-hills.jpg",
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com",
+      "appIconKey": "sparkles",
+      "accentGradient": "from-[#84CC16] to-[#15803D]",
+      "accentText": "text-[#16A34A]",
+      "mobileTags": [
+        "Scan",
+        "Blister",
+        "Rust",
+        "Care"
+      ],
+      "mobilePopularTitle": "Nuwara Eliya Estate",
+      "mobileTrackTitle": "AI Leaf Analysis",
+      "mobileStatusText": "Healthy Leaf Detected (98%)"
+    },
+    {
+      "id": "turmeric-support-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "Turmeric Support",
+      "titleAccentPrefix": "Turmeric",
+      "subtitle": "Smart Crop Management App",
+      "shortSubtitle": "Crop Management App",
+      "desc": "Plant Disease Detection API – A TensorFlow-powered REST API that accepts plant leaf images through POST requests, processes the uploaded images using a trained machine learning model, and predicts the corresponding plant disease. Returns the predicted disease name along with its confidence score in JSON format.",
+      "features": [
+        "Capture or upload plant images",
+        "Send image to backend for prediction",
+        "Display disease name and possible remedy",
+        "Clean and user-friendly UI"
+      ],
+      "techs": [
+        {
+          "name": "React Native",
+          "dotColor": "bg-[#00D8FF]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "SQLite (Offline)",
+          "dotColor": "bg-[#2563EB]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Firebase",
+          "dotColor": "bg-[#F59E0B]",
+          "pillBg": "bg-amber-50 border-amber-200/70"
+        },
+        {
+          "name": "REST API",
+          "dotColor": "bg-[#059669]",
+          "pillBg": "bg-emerald-50 border-emerald-200/70"
+        }
+      ],
+      "heroHeadline": "Smart Turmeric Farming",
+      "heroSubheadline": "Crop & Harvest Guide",
+      "miniAccentTitle": "Yield Tracker",
+      "bannerImg": "/uploads/img_1798089181_1d991a7d.png",
+      "scenicImg": "/uploads/img_1798089192_db561704.png",
+      "liveUrl": "https://github.com/Kavishananjula/Turmeric-Diseases-Detector",
+      "codeUrl": "https://github.com",
+      "appIconKey": "package",
+      "accentGradient": "from-[#F59E0B] to-[#D97706]",
+      "accentText": "text-[#D97706]",
+      "mobileTags": [
+        "Seeds",
+        "Soil",
+        "Care",
+        "Harvest"
+      ],
+      "mobilePopularTitle": "Golden Harvest Batch",
+      "mobileTrackTitle": "Crop Schedule",
+      "mobileStatusText": "Harvest Ready in 12 Days",
+      "framework": "React Native (frontend) and FastAPI (backend)",
+      "liveDesktopImg": "/uploads/img_1798089168_5d9b61e4.png",
+      "liveTallImg": "/uploads/img_1798089173_f905d2e7.png",
+      "liveMobileImg": "/uploads/img_1798089177_48cb937a.png"
+    },
+    {
+      "id": "pharmay-pos",
+      "category": "software",
+      "badgeLabel": "DESKTOP POS & INVENTORY SYSTEM",
+      "title": "PharmaY – Pharmacy POS System",
+      "shortTitle": "PharmaY POS",
+      "subtitle": "Offline Windows Desktop Pharmacy Management System",
+      "desc": "Offline Windows desktop pharmacy management system built for real-world pharmacy operations.",
+      "desc2": "Built with React, TypeScript and Tauri (Rust backend) with a local SQLite database, covering point-of-sale billing, inventory & batch tracking, purchases, suppliers, customers, user roles and sales reporting — fully offline-capable.",
+      "features": [
+        "Point-of-Sale Billing & Checkout",
+        "Inventory & Batch/Expiry Tracking",
+        "Purchase Orders & Suppliers",
+        "Customer Management",
+        "Role-Based Access (Admin/Pharmacist/Cashier)",
+        "Sales & Dashboard Reporting",
+        "Offline-First Desktop App (Tauri)"
+      ],
+      "techs": [
+        {
+          "name": "React",
+          "dotColor": "bg-[#61DAFB]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "TypeScript",
+          "dotColor": "bg-[#3178C6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Tauri (Rust)",
+          "dotColor": "bg-[#FFC131]",
+          "pillBg": "bg-amber-50 border-amber-200/70"
+        },
+        {
+          "name": "SQLite",
+          "dotColor": "bg-[#2563EB]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        }
+      ],
+      "heroHeadline": "Offline-First Pharmacy Management",
+      "heroSubheadline": "PHARMAY · DESKTOP POS",
+      "miniAccentTitle": "Billing & Inventory",
+      "bannerImg": "/uploads/pharmay-suppliers.jpg",
+      "scenicImg": "/uploads/pharmay-login-mobile.jpg",
+      "liveDesktopImg": "/uploads/pharmay-dashboard.jpg",
+      "liveTallImg": "/uploads/pharmay-medicines.jpg",
+      "liveMobileImg": "/uploads/pharmay-dashboard-mobile.jpg",
+      "liveUrl": "https://github.com/Kavishananjula/Pharmacy-Pos-System",
+      "codeUrl": "https://github.com/Kavishananjula/Pharmacy-Pos-System",
+      "framework": "React + TypeScript + Tauri (Rust)"
+    }
+  ],
+  "latestProjects": {
+    "sectionSubtitle": "Recent work shipped for ambitious founders and global brands.",
+    "featured": {
+      "badgeLabel": "AGRITECH • AUTONOMOUS PRECISION BEEKEEPING",
+      "title": "NZ Smart Apiary – Autonomous Predictive Apiary & Digital Twin Platform",
+      "description1": "An enterprise AgriTech SaaS and Digital Twin telemetry platform built for commercial beekeeping operations across New Zealand’s Waikato region.",
+      "description2": "Developed with a crisp sunlit SaaS interface, real-time synthetic fleet simulation across 18 apiary stations, interactive Recharts visualizations, and Leaflet geospatial mapping.",
+      "liveUrl": "https://nz-smart-apiary.vercel.app/",
+      "laptopPreviewImage": "/legacy-assets/nz-smart-apiary-preview.png",
+      "techBadges": [
+        {
+          "name": "Next.js 14",
+          "label": "N"
+        },
+        {
+          "name": "TypeScript",
+          "label": "TS"
+        },
+        {
+          "name": "React",
+          "label": "R"
+        },
+        {
+          "name": "Tailwind CSS",
+          "label": "TW"
+        },
+        {
+          "name": "Leaflet GIS",
+          "label": "GIS"
+        },
+        {
+          "name": "Recharts",
+          "label": "RC"
+        },
+        {
+          "name": "Lucide Icons",
+          "label": "UI"
+        }
+      ],
+      "featurePills": [
+        "Real-Time GIS Command Center",
+        "3D Hive Digital Twins",
+        "Bio-Acoustics AI Diagnostics",
+        "TSP Harvest Route Optimizer"
+      ]
+    },
+    "showcase": {
+      "heading": "Mobile App Projects",
+      "subheading": "Cross-platform mobile applications I've designed & developed",
+      "mobileSlides": [
+        {
+          "id": "slide-isuru",
+          "title": "IsuruEats",
+          "subtitle": "Food Delivery App",
+          "description": "A Sri Lankan street food delivery app with real-time orders, multiple restaurants, and secure payments.",
+          "techLabels": [
+            "React Native",
+            "Expo",
+            "Firebase"
+          ],
+          "link": "#contact",
+          "iconKey": "utensils",
+          "iconColor": "#F97316",
+          "screen1": "/legacy-assets/isuru-food.jpg",
+          "screen2": "/legacy-assets/isuru-food.jpg",
+          "screen3": "/legacy-assets/isuru-food.jpg"
+        },
+        {
+          "id": "slide-bioenhance",
+          "title": "BioEnhance",
+          "subtitle": "Billing & Inventory App",
+          "description": "An offline Android app for product sales, inventory management, and billing.",
+          "techLabels": [
+            "React Native",
+            "SQLite",
+            "PBKDF2"
+          ],
+          "link": "#contact",
+          "iconKey": "leaf",
+          "iconColor": "#16A34A",
+          "screen1": "/legacy-assets/bioenhance-roots.jpg",
+          "screen2": "/legacy-assets/bioenhance-roots.jpg",
+          "screen3": "/legacy-assets/tea-hills.jpg"
+        },
+        {
+          "id": "slide-travel",
+          "title": "Travel Booking App",
+          "subtitle": "Tours & Hotel Reservation",
+          "description": "A travel booking app to explore tours, hotels, and holiday packages across Sri Lanka.",
+          "techLabels": [
+            "Flutter",
+            "Dart",
+            "Firebase"
+          ],
+          "link": "#contact",
+          "iconKey": "plane",
+          "iconColor": "#0284C7",
+          "screen1": "/legacy-assets/srilanka-beach-palms.jpg",
+          "screen2": "/legacy-assets/sigiriya-hero.jpg",
+          "screen3": "/legacy-assets/srilanka-beach-palms.jpg"
+        }
+      ]
+    }
+  }
+}

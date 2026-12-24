@@ -17,6 +17,10 @@ export default defineConfig({
         target: "http://localhost/myportfolioKA",
         changeOrigin: true,
       },
+      "/myportfolioKA/public/uploads": {
+        target: "http://localhost",
+        changeOrigin: true,
+      },
     },
   },
   resolve: {

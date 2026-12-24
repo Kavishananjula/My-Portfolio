@@ -306,6 +306,16 @@ function Services() {
               <div className="relative z-10 flex items-center justify-center -space-x-6 sm:-space-x-7">
                 {/* PHONE 1 (Left, Splash / Welcome Screen) */}
                 <div className="hidden sm:block w-[165px] md:w-[185px] h-[340px] md:h-[380px] rounded-[28px] bg-[#0f172a] p-[5px] shadow-2xl -rotate-3 translate-y-4 relative z-10 border border-slate-600/60">
+                  {activeProject.liveDesktopImg ? (
+                    <div className="w-full h-full rounded-[23px] overflow-hidden relative">
+                      <img
+                        src={activeProject.liveDesktopImg}
+                        alt={`${activeProject.title} Live Mobile Preview`}
+                        className="absolute inset-0 w-full h-full object-cover object-top"
+                      />
+                      <div className="absolute top-2 left-1/2 -translate-x-1/2 w-12 h-3 bg-slate-900 rounded-full z-20 pointer-events-none" />
+                    </div>
+                  ) : (
                   <div className={`w-full h-full rounded-[23px] bg-gradient-to-b ${activeProject.accentGradient ?? 'from-[#FB923C] to-[#EA580C]'} text-white overflow-hidden flex flex-col items-center justify-center p-4 text-center relative`}>
                     <div className="absolute top-2 left-1/2 -translate-x-1/2 w-12 h-3 bg-slate-900 rounded-full" />
                     <div className="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center mb-3 shadow-lg">
@@ -320,11 +330,23 @@ function Services() {
                       <path d="M0,30 C50,5 120,55 200,20 L200,60 L0,60 Z" fill="#ffffff" />
                     </svg>
                   </div>
+                  )}
                 </div>
 
                 {/* PHONE 2 (Center, Upright Prominent Home Screen) */}
                 <div className="w-[210px] sm:w-[225px] md:w-[242px] h-[425px] sm:h-[455px] md:h-[480px] rounded-[32px] bg-[#0f172a] p-[6px] shadow-[0_28px_65px_rgba(10,25,56,0.28)] relative z-30 border border-slate-600/70">
                   <div className="w-full h-full bg-white rounded-[26px] overflow-hidden flex flex-col relative">
+                    {activeProject.liveMobileImg ? (
+                      <>
+                        <img
+                          src={activeProject.liveMobileImg}
+                          alt={`${activeProject.title} Live Mobile Preview`}
+                          className="absolute inset-0 w-full h-full object-cover object-top"
+                        />
+                        <div className="absolute top-1.5 left-1/2 -translate-x-1/2 w-14 h-3 bg-slate-900 rounded-full z-20 pointer-events-none" />
+                      </>
+                    ) : (
+                      <>
                     {/* Status Bar + Dynamic Island */}
                     <div className="px-4 pt-2 pb-1 flex items-center justify-between text-[8px] font-bold text-slate-800 relative">
                       <span>9:41</span>
@@ -419,11 +441,23 @@ function Services() {
                         <span className="text-[6.5px]">Profile</span>
                       </div>
                     </div>
+                      </>
+                    )}
                   </div>
                 </div>
 
                 {/* PHONE 3 (Right, Track / Live Status Screen) */}
                 <div className="hidden md:block w-[170px] lg:w-[185px] h-[345px] lg:h-[385px] rounded-[28px] bg-[#0f172a] p-[5px] shadow-2xl rotate-3 translate-y-4 relative z-20 border border-slate-600/60">
+                  {activeProject.liveTallImg ? (
+                    <div className="w-full h-full rounded-[23px] overflow-hidden relative">
+                      <img
+                        src={activeProject.liveTallImg}
+                        alt={`${activeProject.title} Live Mobile Preview`}
+                        className="absolute inset-0 w-full h-full object-cover object-top"
+                      />
+                      <div className="absolute top-1.5 left-1/2 -translate-x-1/2 w-10 h-2.5 bg-slate-900 rounded-full z-20 pointer-events-none" />
+                    </div>
+                  ) : (
                   <div className="w-full h-full bg-white rounded-[23px] overflow-hidden flex flex-col relative">
                     <div className="px-3 pt-2 pb-1 flex items-center justify-between text-[7.5px] font-bold text-slate-800">
                       <span>9:41</span>
@@ -492,6 +526,7 @@ function Services() {
                       </div>
                     </div>
                   </div>
+                  )}
                 </div>
               </div>
             </div>
@@ -2549,8 +2584,42 @@ function Footer() {
   );
 }
 
+function useScrollRestoration() {
+  useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+
+    const saved = sessionStorage.getItem('scrollY');
+    if (saved) {
+      const y = parseInt(saved, 10);
+      const restore = () => window.scrollTo(0, y);
+      restore();
+      // Images/fonts can still be loading and growing the page height after mount,
+      // so retry briefly until layout settles at the saved position.
+      const timers = [50, 150, 300, 600, 1000].map((delay) => window.setTimeout(restore, delay));
+      return () => timers.forEach((t) => window.clearTimeout(t));
+    }
+  }, []);
+
+  useEffect(() => {
+    const saveScroll = () => sessionStorage.setItem('scrollY', String(window.scrollY));
+    window.addEventListener('scroll', saveScroll, { passive: true });
+    window.addEventListener('beforeunload', saveScroll);
+    return () => {
+      window.removeEventListener('scroll', saveScroll);
+      window.removeEventListener('beforeunload', saveScroll);
+    };
+  }, []);
+}
+
 export default function App() {
-  if (typeof window !== 'undefined' && window.location.hash === '#admin') {
+  useScrollRestoration();
+
+  if (
+    typeof window !== 'undefined' &&
+    (window.location.hash === '#admin' || window.location.pathname.replace(/\/+$/, '') === '/admin')
+  ) {
     return <AdminPanel />;
   }
 
