@@ -570,7 +570,7 @@ function Services() {
                 ].map((src, idx) => (
                   <div
                     key={idx}
-                    className="w-[140px] sm:w-[170px] h-[95px] sm:h-[112px] rounded-xl overflow-hidden border border-slate-200/90 shadow-lg bg-slate-50 shrink-0"
+                    className="w-[190px] sm:w-[225px] h-[130px] sm:h-[150px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0"
                   >
                     {src && (
                       <img
