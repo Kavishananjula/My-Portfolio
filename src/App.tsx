@@ -573,7 +573,7 @@ function Services() {
                   <div
                     key={idx}
                     onClick={() => src && setLightboxImg(src)}
-                    className={`w-[190px] sm:w-[225px] h-[130px] sm:h-[150px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0 ${src ? 'cursor-zoom-in hover:scale-[1.03] transition-transform' : ''}`}
+                    className={`w-[230px] sm:w-[275px] h-[160px] sm:h-[185px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0 ${src ? 'cursor-zoom-in hover:scale-[1.03] transition-transform' : ''}`}
                   >
                     {src && (
                       <img
