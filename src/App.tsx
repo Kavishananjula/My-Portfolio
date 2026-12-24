@@ -530,6 +530,59 @@ function Services() {
                 </div>
               </div>
             </div>
+          ) : activeProject.category === 'software' ? (
+            /* SOFTWARE COLLAGE: Normal-size Laptop Screenshot + 2 Smaller Screenshots Below */
+            <div className="lg:col-span-7 relative flex flex-col items-center justify-center gap-5 min-h-[380px] sm:min-h-[450px] select-none">
+              {/* Main Laptop Mockup, Normal Size */}
+              <div className="relative w-full max-w-[460px] drop-shadow-2xl">
+                <div className="relative w-full aspect-[344/224]">
+                  <div
+                    className="absolute bg-white overflow-hidden rounded-t-[3px] z-0"
+                    style={{ left: '14%', top: '4.8%', width: '72%', height: '68%' }}
+                  >
+                    {activeProject.liveDesktopImg ? (
+                      <img
+                        src={activeProject.liveDesktopImg}
+                        alt={`${activeProject.title} Live Website Preview`}
+                        className="absolute inset-0 w-full h-full object-cover object-top"
+                      />
+                    ) : (
+                      <img
+                        src={activeProject.bannerImg}
+                        alt={activeProject.title}
+                        className="absolute inset-0 w-full h-full object-cover"
+                      />
+                    )}
+                  </div>
+                  <img
+                    src={laptopFrame}
+                    alt={activeProject.title}
+                    className="absolute inset-0 w-full h-full object-contain pointer-events-none select-none z-10"
+                  />
+                </div>
+              </div>
+
+              {/* 2 Smaller Screenshots Below */}
+              <div className="flex items-center justify-center gap-4">
+                {[
+                  activeProject.liveTallImg ?? activeProject.bannerImg,
+                  activeProject.liveMobileImg ?? activeProject.scenicImg,
+                ].map((src, idx) => (
+                  <div
+                    key={idx}
+                    className="w-[140px] sm:w-[170px] h-[95px] sm:h-[112px] rounded-xl overflow-hidden border border-slate-200/90 shadow-lg bg-slate-50 shrink-0"
+                  >
+                    {src && (
+                      <img
+                        src={src}
+                        alt={`${activeProject.title} Screenshot ${idx + 2}`}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
           ) : (
             /* WEB COLLAGE: Tall Full-Page Scroll + Laptop + Mobile Preview */
             <div className="lg:col-span-7 relative flex items-center justify-center min-h-[340px] sm:min-h-[430px] select-none">
