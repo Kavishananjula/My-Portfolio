@@ -1,0 +1,10 @@
+{
+  "framework": "vite",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/portfolio.php", "destination": "/api/portfolio" },
+    { "source": "/api/upload.php", "destination": "/api/upload" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
