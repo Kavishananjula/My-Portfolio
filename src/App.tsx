@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, type FormEvent } from 'react';
+import { createPortal } from 'react-dom';
 import { usePortfolio } from './context/PortfolioContext';
 import type { MyProjectRecord, ProjectCategory } from './types/portfolio';
 import { getAppIcon } from './lib/projectIcons';
@@ -179,6 +180,7 @@ function Services() {
 
   const [activeTab, setActiveTab] = useState<ProjectCategory>('web');
   const [selectedId, setSelectedId] = useState<string>('sunway-holidays');
+  const [lightboxImg, setLightboxImg] = useState<string | null>(null);
 
   useEffect(() => {
     if (!projectsList.some((p) => p.id === selectedId) && projectsList[0]) {
@@ -570,7 +572,8 @@ function Services() {
                 ].map((src, idx) => (
                   <div
                     key={idx}
-                    className="w-[190px] sm:w-[225px] h-[130px] sm:h-[150px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0"
+                    onClick={() => src && setLightboxImg(src)}
+                    className={`w-[190px] sm:w-[225px] h-[130px] sm:h-[150px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0 ${src ? 'cursor-zoom-in hover:scale-[1.03] transition-transform' : ''}`}
                   >
                     {src && (
                       <img
@@ -582,6 +585,29 @@ function Services() {
                   </div>
                 ))}
               </div>
+
+              {/* Lightbox: click a screenshot above to view it full size (portaled to <body> so it always paints above the navbar) */}
+              {lightboxImg && createPortal(
+                <div
+                  className="fixed inset-0 z-[200] bg-[#0a1938]/85 backdrop-blur-sm flex items-center justify-center p-6 cursor-zoom-out"
+                  onClick={() => setLightboxImg(null)}
+                >
+                  <button
+                    onClick={() => setLightboxImg(null)}
+                    className="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
+                    aria-label="Close"
+                  >
+                    <X className="w-5 h-5" />
+                  </button>
+                  <img
+                    src={lightboxImg}
+                    alt="Full size preview"
+                    className="max-w-full max-h-full rounded-xl shadow-2xl object-contain"
+                    onClick={(e) => e.stopPropagation()}
+                  />
+                </div>,
+                document.body
+              )}
             </div>
           ) : (
             /* WEB COLLAGE: Tall Full-Page Scroll + Laptop + Mobile Preview */
