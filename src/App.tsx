@@ -181,6 +181,7 @@ function Services() {
   const [activeTab, setActiveTab] = useState<ProjectCategory>('web');
   const [selectedId, setSelectedId] = useState<string>('sunway-holidays');
   const [lightboxImg, setLightboxImg] = useState<string | null>(null);
+  const [softwareSlideIndex, setSoftwareSlideIndex] = useState(0);
 
   useEffect(() => {
     if (!projectsList.some((p) => p.id === selectedId) && projectsList[0]) {
@@ -210,6 +211,29 @@ function Services() {
       setSelectedId(filteredProjects[0].id);
     }
   }, [activeTab, filteredProjects, selectedId]);
+
+  const softwareSlides = useMemo(() => {
+    if (!activeProject || activeProject.category !== 'software') return [];
+    return [
+      activeProject.liveDesktopImg,
+      activeProject.liveTallImg,
+      activeProject.liveMobileImg,
+      activeProject.bannerImg,
+      activeProject.scenicImg,
+    ].filter((src, idx, arr): src is string => Boolean(src) && arr.indexOf(src) === idx);
+  }, [activeProject]);
+
+  useEffect(() => {
+    setSoftwareSlideIndex(0);
+  }, [activeProject?.id]);
+
+  useEffect(() => {
+    if (softwareSlides.length < 2) return;
+    const timer = setInterval(() => {
+      setSoftwareSlideIndex((i) => (i + 1) % softwareSlides.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [softwareSlides]);
 
   const handleTabChange = (tab: ProjectCategory) => {
     setActiveTab(tab);
@@ -533,60 +557,41 @@ function Services() {
               </div>
             </div>
           ) : activeProject.category === 'software' ? (
-            /* SOFTWARE COLLAGE: Normal-size Laptop Screenshot + 2 Smaller Screenshots Below */
-            <div className="lg:col-span-7 relative flex flex-col items-center justify-center gap-5 min-h-[380px] sm:min-h-[450px] select-none">
-              {/* Main Laptop Mockup, Normal Size */}
-              <div className="relative w-full max-w-[460px] drop-shadow-2xl">
-                <div className="relative w-full aspect-[344/224]">
-                  <div
-                    className="absolute bg-white overflow-hidden rounded-t-[3px] z-0"
-                    style={{ left: '14%', top: '4.8%', width: '72%', height: '68%' }}
-                  >
-                    {activeProject.liveDesktopImg ? (
-                      <img
-                        src={activeProject.liveDesktopImg}
-                        alt={`${activeProject.title} Live Website Preview`}
-                        className="absolute inset-0 w-full h-full object-cover object-top"
-                      />
-                    ) : (
-                      <img
-                        src={activeProject.bannerImg}
-                        alt={activeProject.title}
-                        className="absolute inset-0 w-full h-full object-cover"
-                      />
-                    )}
-                  </div>
+            /* SOFTWARE SLIDESHOW: One wide screenshot at a time, auto-advancing every 5s */
+            <div className="lg:col-span-7 relative flex flex-col items-center justify-center min-h-[380px] sm:min-h-[450px] select-none">
+              <div
+                onClick={() => softwareSlides[softwareSlideIndex] && setLightboxImg(softwareSlides[softwareSlideIndex])}
+                className={`relative w-full max-w-[640px] aspect-[16/10] rounded-2xl overflow-hidden border-2 border-[#0a1938] shadow-2xl bg-slate-50 ${softwareSlides.length ? 'cursor-zoom-in' : ''}`}
+              >
+                {softwareSlides.map((src, idx) => (
                   <img
-                    src={laptopFrame}
-                    alt={activeProject.title}
-                    className="absolute inset-0 w-full h-full object-contain pointer-events-none select-none z-10"
+                    key={src}
+                    src={src}
+                    alt={`${activeProject.title} Screenshot ${idx + 1}`}
+                    className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 ${
+                      idx === softwareSlideIndex ? 'opacity-100' : 'opacity-0'
+                    }`}
                   />
-                </div>
-              </div>
-
-              {/* 2 Smaller Screenshots Below */}
-              <div className="flex items-center justify-center gap-4">
-                {[
-                  activeProject.liveTallImg ?? activeProject.bannerImg,
-                  activeProject.liveMobileImg ?? activeProject.scenicImg,
-                ].map((src, idx) => (
-                  <div
-                    key={idx}
-                    onClick={() => src && setLightboxImg(src)}
-                    className={`w-[230px] sm:w-[275px] h-[160px] sm:h-[185px] rounded-xl overflow-hidden border-2 border-[#0a1938] shadow-lg bg-slate-50 shrink-0 ${src ? 'cursor-zoom-in hover:scale-[1.03] transition-transform' : ''}`}
-                  >
-                    {src && (
-                      <img
-                        src={src}
-                        alt={`${activeProject.title} Screenshot ${idx + 2}`}
-                        className="w-full h-full object-cover object-top"
-                      />
-                    )}
-                  </div>
                 ))}
               </div>
 
-              {/* Lightbox: click a screenshot above to view it full size (portaled to <body> so it always paints above the navbar) */}
+              {softwareSlides.length > 1 && (
+                <div className="flex items-center justify-center gap-2 mt-4">
+                  {softwareSlides.map((src, idx) => (
+                    <button
+                      key={src}
+                      type="button"
+                      onClick={() => setSoftwareSlideIndex(idx)}
+                      aria-label={`Show screenshot ${idx + 1}`}
+                      className={`h-2 rounded-full transition-all ${
+                        idx === softwareSlideIndex ? 'w-6 bg-[#059669]' : 'w-2 bg-slate-300'
+                      }`}
+                    />
+                  ))}
+                </div>
+              )}
+
+              {/* Lightbox: click the screenshot above to view it full size (portaled to <body> so it always paints above the navbar) */}
               {lightboxImg && createPortal(
                 <div
                   className="fixed inset-0 z-[200] bg-[#0a1938]/85 backdrop-blur-sm flex items-center justify-center p-6 cursor-zoom-out"
