@@ -1090,11 +1090,11 @@ function Services() {
 
             {/* Thumbnails Grid (Mobile App Icon Cards vs Laptop Thumbnails) */}
             <div
-              className={`flex-1 grid gap-2.5 sm:gap-3 ${
+              className={
                 activeTab === 'mobile'
-                  ? 'grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5'
-                  : 'grid-cols-1 sm:grid-cols-3 max-w-3xl mx-auto'
-              }`}
+                  ? 'flex-1 flex flex-wrap justify-center gap-2.5 sm:gap-3'
+                  : 'flex-1 grid gap-2.5 sm:gap-3 grid-cols-1 sm:grid-cols-3 max-w-3xl mx-auto'
+              }
             >
               {filteredProjects.map((proj) => {
                 const isSelected = proj.id === activeProject.id;
@@ -1106,7 +1106,7 @@ function Services() {
                       key={proj.id}
                       type="button"
                       onClick={() => setSelectedId(proj.id)}
-                      className={`group rounded-xl p-2.5 sm:p-3 flex items-center gap-2.5 text-left transition-all cursor-pointer ${
+                      className={`group w-full sm:w-[220px] rounded-xl p-2.5 sm:p-3 flex items-center gap-2.5 text-left transition-all cursor-pointer ${
                         isSelected
                           ? 'bg-emerald-50/70 border-2 border-[#059669] shadow-[0_8px_24px_rgba(5,150,105,0.16)] -translate-y-0.5'
                           : 'bg-white border border-slate-200/90 hover:border-emerald-300 hover:shadow-sm'
@@ -1123,7 +1123,7 @@ function Services() {
                             isSelected ? 'text-[#059669]' : 'text-[#0a1938]'
                           }`}
                         >
-                          {proj.title}
+                          {proj.shortTitle ?? proj.title}
                         </div>
                         <div className="text-[10px] text-slate-500 font-medium truncate mt-0.5">
                           {proj.shortSubtitle ?? proj.subtitle}
