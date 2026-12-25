@@ -139,7 +139,7 @@ function newProject(): MyProjectRecord {
 }
 
 export default function AdminPanel() {
-  const { data, setData, refresh } = usePortfolio();
+  const { data, setData } = usePortfolio();
   const [draft, setDraft] = useState<PortfolioData>(data);
 
   useEffect(() => {
@@ -184,7 +184,6 @@ export default function AdminPanel() {
     try {
       await savePortfolio(password, draft);
       setData(draft);
-      await refresh();
       setStatus('Saved to server successfully.');
     } catch {
       savePortfolioLocal(draft);
