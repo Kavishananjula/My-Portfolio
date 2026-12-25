@@ -568,7 +568,7 @@ function Services() {
                     key={src}
                     src={src}
                     alt={`${activeProject.title} Screenshot ${idx + 1}`}
-                    className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 ${
+                    className={`absolute inset-0 w-full h-full object-contain transition-opacity duration-700 ${
                       idx === softwareSlideIndex ? 'opacity-100' : 'opacity-0'
                     }`}
                   />
