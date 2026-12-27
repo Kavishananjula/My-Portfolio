@@ -217,7 +217,7 @@ export default function Hero() {
                 <img
                   src={hero.photoUrl || PROFILE.photo}
                   alt={hero.name || PROFILE.name}
-                  className="w-auto h-[420px] sm:h-[480px] lg:h-[82vh] lg:min-h-[490px] lg:max-h-[660px] max-w-none object-contain object-bottom drop-shadow-[0_18px_35px_rgba(0,0,0,0.65)]"
+                  className="w-auto h-[370px] sm:h-[420px] lg:h-[72vh] lg:min-h-[430px] lg:max-h-[580px] max-w-none object-contain object-bottom drop-shadow-[0_18px_35px_rgba(0,0,0,0.65)]"
                 />
               </div>
             </div>
