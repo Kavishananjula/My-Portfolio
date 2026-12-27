@@ -135,7 +135,7 @@ export default function Hero() {
   ];
 
   const socialLinks = [
-    { name: 'LinkedIn', href: 'https://linkedin.com', bg: 'bg-[#0A66C2]', icon: LinkedInBadgeIcon },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/kavishan-anjula-08a6bb260/', bg: 'bg-[#0A66C2]', icon: LinkedInBadgeIcon },
     { name: 'GitHub', href: 'https://github.com', bg: 'bg-[#181717]', icon: GitHubBadgeIcon },
   ];
 

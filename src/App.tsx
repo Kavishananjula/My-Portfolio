@@ -1898,7 +1898,7 @@ function CTA() {
             {/* Bottom Social Link Rows */}
             <div className="relative z-10 mt-6 pt-5 border-t border-white/10 space-y-1.5">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/kavishan-anjula-08a6bb260/"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-white/[0.06] transition-colors group"
@@ -1917,7 +1917,7 @@ function CTA() {
               </a>
 
               <a
-                href="https://wa.me/94761234567"
+                href="https://wa.me/94715246052"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-white/[0.06] transition-colors group"
@@ -1932,7 +1932,7 @@ function CTA() {
                     <span className="text-xs sm:text-sm font-semibold text-white/95 group-hover:text-[#00f078] transition-colors">
                       WhatsApp
                     </span>
-                    <span className="text-[11px] text-slate-300/80 font-mono">+94 76 123 4567</span>
+                    <span className="text-[11px] text-slate-300/80 font-mono">+94 71 524 6052</span>
                   </div>
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#00f078] transition-colors" />
@@ -2494,7 +2494,7 @@ function Footer() {
             <div className="flex items-center gap-3">
               {/* LinkedIn */}
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/kavishan-anjula-08a6bb260/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -2603,11 +2603,11 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+94761234567"
+                  href="tel:+94715246052"
                   className="inline-flex items-center gap-2.5 hover:text-[#00f078] transition-colors"
                 >
                   <Phone className="w-4 h-4 text-[#00f078] shrink-0" />
-                  <span>+94 76 123 4567</span>
+                  <span>+94 71 524 6052</span>
                 </a>
               </li>
               <li className="inline-flex items-center gap-2.5">
