@@ -1393,20 +1393,15 @@ function Projects() {
             onMouseEnter={() => setSliderPaused(true)}
             onMouseLeave={() => setSliderPaused(false)}
           >
-            {/* LEFT: Project 1 box */}
+            {/* LEFT: Active project box (always matches the center phone screens) */}
             {(() => {
-              const card = slides[0] ?? activeSlide;
+              const card = activeSlide;
               const Icon = getAppIcon(card.iconKey) ?? UtensilsCrossed;
-              const selected = slideIndex === 0;
               return (
                 <button
                   type="button"
-                  onClick={() => setSlideIndex(0)}
-                  className={`text-left bg-white rounded-2xl border shadow-[0_10px_35px_rgba(10,25,56,0.06)] p-5 sm:p-6 transition-all cursor-pointer ${
-                    selected
-                      ? 'border-[#059669] ring-2 ring-[#059669]/20 -translate-y-0.5'
-                      : 'border-slate-200/80 hover:border-emerald-300/70'
-                  }`}
+                  onClick={() => setSlideIndex(slideIndex)}
+                  className="text-left bg-white rounded-2xl border shadow-[0_10px_35px_rgba(10,25,56,0.06)] p-5 sm:p-6 transition-all cursor-pointer border-[#059669] ring-2 ring-[#059669]/20 -translate-y-0.5"
                 >
                   <div className="flex items-center gap-3">
                     <div
@@ -1524,22 +1519,21 @@ function Projects() {
               </div>
             </div>
 
-            {/* RIGHT: Project 2 + Project 3 boxes */}
+            {/* RIGHT: Next two upcoming projects (relative to the active slide) */}
             <div className="space-y-4">
-              {[slides[1], slides[2]].filter(Boolean).map((card, i) => {
-                const idx = i + 1;
+              {[1, 2].map((offset) => (slideIndex + offset) % slides.length)
+                .filter((idx, i, arr) => idx !== slideIndex && arr.indexOf(idx) === i)
+                .map((idx) => slides[idx])
+                .filter(Boolean)
+                .map((card) => {
+                const idx = slides.indexOf(card);
                 const Icon = getAppIcon(card.iconKey) ?? Smartphone;
-                const selected = slideIndex === idx;
                 return (
                   <button
                     key={card.id}
                     type="button"
                     onClick={() => setSlideIndex(idx)}
-                    className={`w-full text-left bg-white rounded-2xl border shadow-[0_10px_35px_rgba(10,25,56,0.06)] p-4 sm:p-5 transition-all cursor-pointer ${
-                      selected
-                        ? 'border-[#059669] ring-2 ring-[#059669]/20 -translate-y-0.5'
-                        : 'border-slate-200/80 hover:border-emerald-300/70'
-                    }`}
+                    className="w-full text-left bg-white rounded-2xl border shadow-[0_10px_35px_rgba(10,25,56,0.06)] p-4 sm:p-5 transition-all cursor-pointer border-slate-200/80 hover:border-emerald-300/70"
                   >
                     <div className="flex items-center gap-3">
                       <div
