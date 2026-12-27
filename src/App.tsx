@@ -2059,7 +2059,7 @@ function ClientReviews() {
   const reviews = [
     {
       name: 'Dilanka Mihiran',
-      role: 'Software Engineer, QB Lanka',
+      role: '',
       initials: 'DM',
       avatarBg: 'from-[#059669] to-[#047857]',
       quote:
@@ -2292,9 +2292,11 @@ function ClientReviews() {
                         <div className="font-display font-extrabold text-sm sm:text-[15px] text-[#0a1938] leading-tight truncate">
                           {rev.name}
                         </div>
-                        <div className="text-[11px] sm:text-xs text-slate-500 mt-0.5 truncate">
-                          {rev.role}
-                        </div>
+                        {rev.role ? (
+                          <div className="text-[11px] sm:text-xs text-slate-500 mt-0.5 truncate">
+                            {rev.role}
+                          </div>
+                        ) : null}
                       </div>
                     </div>
                   </div>
