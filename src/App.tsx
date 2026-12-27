@@ -2066,44 +2066,20 @@ function ClientReviews() {
         'Kavishan delivered a high-quality web application on time. His communication was excellent and he was very flexible with our requirements.',
     },
     {
-      name: 'Nimasha Fernando',
-      role: 'Project Manager, Sunway Holidays',
-      initials: 'NF',
-      avatarBg: 'from-[#0284c7] to-[#0369a1]',
-      quote:
-        'A highly skilled and dedicated developer. Kavishan quickly understood our needs and built a reliable, user-friendly system. Highly recommended!',
-    },
-    {
-      name: 'Tharindu Perera',
-      role: 'Business Owner, BioEnhance',
-      initials: 'TP',
+      name: 'Charith Madushan',
+      role: 'App Owner, BioEnhance',
+      initials: 'CM',
       avatarBg: 'from-[#0a1938] to-[#1e3a8a]',
       quote:
         'Great attention to detail and problem-solving skills. The mobile app he developed for our business works smoothly and has received positive feedback from our users.',
     },
     {
-      name: 'Sahan Wijeratne',
-      role: 'Director, Sri Lanka Luxurious Holidays',
-      initials: 'SW',
+      name: 'Sachin Perera',
+      role: 'Owner, Thilak Store',
+      initials: 'SP',
       avatarBg: 'from-[#0d9488] to-[#0f766e]',
       quote:
-        'Working with Kavishan transformed our online presence. Our custom CMS and booking inquiry flow load quickly, rank well on Google, and increased direct inquiries.',
-    },
-    {
-      name: 'Kasun Jayasinghe',
-      role: 'Operations Manager, Grand Ocean Park',
-      initials: 'KJ',
-      avatarBg: 'from-[#b45309] to-[#92400e]',
-      quote:
-        'From interactive dining menus to seamless table and event bookings, Kavishan crafted an elegant hospitality platform with an easy-to-manage admin panel.',
-    },
-    {
-      name: 'Liam Henderson',
-      role: 'AgriTech Lead, NZ Smart Apiary',
-      initials: 'LH',
-      avatarBg: 'from-[#15803d] to-[#166534]',
-      quote:
-        'Exceptional engineering on our GIS Command Center and Hive Digital Twin dashboard. The live telemetry interface and visualizations exceeded every expectation.',
+        'Kavishan built a reliable system for Thilak Store that made managing our daily sales and inventory so much easier. Fast, simple, and exactly what we needed.',
     },
   ];
 
