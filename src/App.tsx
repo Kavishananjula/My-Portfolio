@@ -624,7 +624,7 @@ function Services() {
                     <img
                       src={activeProject.liveTallImg}
                       alt={`${activeProject.title} Live Full Page Preview`}
-                      className="absolute inset-0 w-full h-full object-cover object-top"
+                      className="absolute inset-0 w-full h-full object-contain bg-white"
                     />
                   ) : activeProject.liveDesktopImg ? (
                     <div className="w-full h-full flex flex-col bg-[#FAF8F4]">
@@ -812,7 +812,7 @@ function Services() {
                         <img
                           src={activeProject.liveDesktopImg}
                           alt={`${activeProject.title} Live Website Preview`}
-                          className="absolute inset-0 w-full h-full object-cover object-top"
+                          className="absolute inset-0 w-full h-full object-contain bg-white"
                         />
                       ) : (
                         <div className="absolute inset-0 flex flex-col">
@@ -886,7 +886,7 @@ function Services() {
                         key={`${activeProject.id}-mockup3`}
                         src={activeProject.liveMobileImg || activeProject.liveTallImg || activeProject.liveDesktopImg}
                         alt={`${activeProject.title} Live Mobile Preview`}
-                        className="absolute inset-0 w-full h-full object-cover object-top"
+                        className="absolute inset-0 w-full h-full object-contain bg-white"
                       />
                     ) : (
                       <>
