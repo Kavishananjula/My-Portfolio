@@ -5,7 +5,7 @@
       "Mobile App Developer",
       "Web Developer"
     ],
-    "photoUrl": "/legacy-assets/profile-cutout.png"
+    "photoUrl": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191459869_586723ee.png"
   },
   "myProjects": [
     {
@@ -62,8 +62,8 @@
       "bannerImg": "/legacy-assets/tea-hills.jpg",
       "scenicImg": "/legacy-assets/srilanka-beach-palms.jpg",
       "liveDesktopImg": "/legacy-assets/sunway-desktop.png",
-      "liveTallImg": "/legacy-assets/sunway-mobile.png",
-      "liveMobileImg": "/legacy-assets/sunway-mobile.png",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798397629509_cb8dd31d.jpeg",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798397588148_26001439.jpeg",
       "liveUrl": "https://sunwayholidays.lk/",
       "codeUrl": "https://github.com",
       "framework": "Laravel 10"
@@ -118,7 +118,9 @@
       "liveDesktopImg": "/legacy-assets/ceylonluxe-desktop.jpg",
       "liveUrl": "https://srilankaluxuriousholidays.com/",
       "codeUrl": "https://github.com",
-      "framework": "Custom PHP CMS"
+      "framework": "Custom PHP CMS",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798398129150_094ae6e9.jpeg",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798398131301_dbe16731.jpeg"
     },
     {
       "id": "grand-ocean-park",
@@ -182,7 +184,7 @@
       "titleAccentPrefix": "Isuru",
       "subtitle": "Sri Lankan Food Delivery App",
       "shortSubtitle": "Food Delivery App",
-      "desc": "A mobile food delivery application that connects users with local restaurants and street food vendors across Sri Lanka.",
+      "desc": "A Sri Lankan street food delivery app with real-time orders, multiple restaurants, and secure payments.",
       "features": [
         "Restaurant & food browsing",
         "Smart delivery management",
@@ -216,7 +218,7 @@
       "heroHeadline": "Sri Lankan Street Food",
       "heroSubheadline": "Delivered to You!!",
       "miniAccentTitle": "Track Order",
-      "bannerImg": "/legacy-assets/isuru-food.jpg",
+      "bannerImg": "",
       "scenicImg": "/legacy-assets/isuru-food.jpg",
       "liveUrl": "#contact",
       "codeUrl": "https://github.com",
@@ -231,24 +233,28 @@
       ],
       "mobilePopularTitle": "Negombo Food Hub",
       "mobileTrackTitle": "Track Order",
-      "mobileStatusText": "Your Order is on the Way!"
+      "mobileStatusText": "Your Order is on the Way!",
+      "liveDesktopImg": "",
+      "liveTallImg": "",
+      "liveMobileImg": "",
+      "shortTitle": "IsuruEats",
+      "desc2": ""
     },
     {
       "id": "bioenhance-mobile",
       "category": "mobile",
       "badgeLabel": "MOBILE APP PROJECT",
-      "title": "BioEnhance",
+      "title": "BioEnhance – Offline-First Mobile POS & Field Sales App ",
       "titleAccentPrefix": "Bio",
       "subtitle": "Billing & Inventory Mobile App",
       "shortSubtitle": "Billing & Inventory App",
-      "desc": "An offline-first Android application built for natural product sales, stock tracking, and instant invoice generation.",
+      "desc": "Architected offline-first mobile sales, invoicing, inventory, customer balance, and reporting workflows backed by a local SQLite \ndatabase. ",
       "features": [
-        "Offline SQLite storage",
-        "Instant PDF invoicing",
-        "Inventory stock alerts",
-        "PBKDF2 encrypted login",
-        "Daily sales reports",
-        "Customer ledger tracking"
+        "Architected offline-first mobile sales",
+        "invoicing",
+        "inventory",
+        "customer balance",
+        "reporting workflows backed by a local SQLite database"
       ],
       "techs": [
         {
@@ -275,9 +281,9 @@
       "heroHeadline": "Offline Billing & Stock",
       "heroSubheadline": "Fast Inventory Sync",
       "miniAccentTitle": "Live Invoice",
-      "bannerImg": "/legacy-assets/bioenhance-roots.jpg",
-      "scenicImg": "/legacy-assets/tea-hills.jpg",
-      "liveUrl": "#contact",
+      "bannerImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194268096_d5bf8114.jpeg",
+      "scenicImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194270769_158d4089.jpeg",
+      "liveUrl": "https://github.com/Kavishananjula/Bioenhance-mobile-app",
       "codeUrl": "https://github.com",
       "appIconKey": "leaf",
       "accentGradient": "from-[#22C55E] to-[#15803D]",
@@ -290,125 +296,13 @@
       ],
       "mobilePopularTitle": "Organic Turmeric Kit",
       "mobileTrackTitle": "Invoice Summary",
-      "mobileStatusText": "Invoice Synced Offline!"
-    },
-    {
-      "id": "travel-booking-mobile",
-      "category": "mobile",
-      "badgeLabel": "MOBILE APP PROJECT",
-      "title": "Travel Booking",
-      "titleAccentPrefix": "Travel",
-      "subtitle": "Tours & Hotel Reservation App",
-      "shortSubtitle": "Tour & Travel App",
-      "desc": "A cross-platform Sri Lanka travel companion app enabling seamless tour discovery, hotel bookings, and live itineraries.",
-      "features": [
-        "Explore curated Sri Lanka tours",
-        "Instant hotel room booking",
-        "Interactive trip planner",
-        "Live booking notifications",
-        "Multi-currency estimator",
-        "Offline itinerary access"
-      ],
-      "techs": [
-        {
-          "name": "Flutter",
-          "dotColor": "bg-[#00B5F8]",
-          "pillBg": "bg-sky-50 border-sky-200/70"
-        },
-        {
-          "name": "Dart",
-          "dotColor": "bg-[#0175C2]",
-          "pillBg": "bg-blue-50 border-blue-200/70"
-        },
-        {
-          "name": "Firebase",
-          "dotColor": "bg-[#F59E0B]",
-          "pillBg": "bg-amber-50 border-amber-200/70"
-        },
-        {
-          "name": "Google Maps",
-          "dotColor": "bg-[#16A34A]",
-          "pillBg": "bg-emerald-50 border-emerald-200/70"
-        }
-      ],
-      "heroHeadline": "Explore Sri Lanka Tours",
-      "heroSubheadline": "Book Hotels Easily",
-      "miniAccentTitle": "Trip Itinerary",
-      "bannerImg": "/legacy-assets/srilanka-beach-palms.jpg",
-      "scenicImg": "/legacy-assets/sigiriya-hero.jpg",
-      "liveUrl": "#contact",
-      "codeUrl": "https://github.com",
-      "appIconKey": "plane",
-      "accentGradient": "from-[#38BDF8] to-[#0284C7]",
-      "accentText": "text-[#0284C7]",
-      "mobileTags": [
-        "Tours",
-        "Hotels",
-        "Beaches",
-        "Packages"
-      ],
-      "mobilePopularTitle": "Mirissa Coastal Escape",
-      "mobileTrackTitle": "Trip Itinerary",
-      "mobileStatusText": "Booking Confirmed!"
-    },
-    {
-      "id": "doctor-tea-mobile",
-      "category": "mobile",
-      "badgeLabel": "MOBILE APP PROJECT",
-      "title": "Doctor Tea",
-      "titleAccentPrefix": "Doctor",
-      "subtitle": "Smart Plant Disease Detection",
-      "shortSubtitle": "Plant Disease Detection",
-      "desc": "AI-powered mobile diagnostic assistant helping Sri Lankan tea planters detect leaf diseases in seconds via camera scan.",
-      "features": [
-        "Camera leaf disease scan",
-        "TensorFlow Lite AI model",
-        "Instant treatment remedies",
-        "Offline plantation mode",
-        "Yield health history logs",
-        "Sinhala & English guides"
-      ],
-      "techs": [
-        {
-          "name": "Flutter",
-          "dotColor": "bg-[#00B5F8]",
-          "pillBg": "bg-sky-50 border-sky-200/70"
-        },
-        {
-          "name": "TensorFlow Lite",
-          "dotColor": "bg-[#FF6F00]",
-          "pillBg": "bg-orange-50 border-orange-200/70"
-        },
-        {
-          "name": "Python API",
-          "dotColor": "bg-[#3776AB]",
-          "pillBg": "bg-blue-50 border-blue-200/70"
-        },
-        {
-          "name": "Firebase",
-          "dotColor": "bg-[#F59E0B]",
-          "pillBg": "bg-amber-50 border-amber-200/70"
-        }
-      ],
-      "heroHeadline": "Scan Tea Leaves Fast",
-      "heroSubheadline": "AI Crop Diagnostics",
-      "miniAccentTitle": "Scan Result",
-      "bannerImg": "/legacy-assets/tea-hills.jpg",
-      "scenicImg": "/legacy-assets/tea-hills.jpg",
-      "liveUrl": "#contact",
-      "codeUrl": "https://github.com",
-      "appIconKey": "sparkles",
-      "accentGradient": "from-[#84CC16] to-[#15803D]",
-      "accentText": "text-[#16A34A]",
-      "mobileTags": [
-        "Scan",
-        "Blister",
-        "Rust",
-        "Care"
-      ],
-      "mobilePopularTitle": "Nuwara Eliya Estate",
-      "mobileTrackTitle": "AI Leaf Analysis",
-      "mobileStatusText": "Healthy Leaf Detected (98%)"
+      "mobileStatusText": "Invoice Synced Offline!",
+      "shortTitle": "BioEnhance Mobile App",
+      "desc2": "Implemented camera-based QR product scanning, OCR-assisted bank deposit receipt parsing via third-party API integration, \nand role-based access for administrators and sales representatives. ",
+      "framework": "React Native",
+      "liveDesktopImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194261360_1a96ca7b.jpeg",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194263518_b94710d6.jpeg",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194265933_7f31acd5.jpeg"
     },
     {
       "id": "turmeric-support-mobile",
@@ -522,6 +416,196 @@
       "liveUrl": "https://github.com/Kavishananjula/Pharmacy-Pos-System",
       "codeUrl": "https://github.com/Kavishananjula/Pharmacy-Pos-System",
       "framework": "React + TypeScript + Tauri (Rust)"
+    },
+    {
+      "id": "project-1798096863036",
+      "category": "software",
+      "badgeLabel": "GROCERY POS & INVENTORY SYSTEM",
+      "title": "Retail POS — Sinhala/English Grocery POS & Inventory System",
+      "subtitle": "Bilingual Grocery & Retail Billing System",
+      "desc": "Bilingual (Sinhala/English) point-of-sale and inventory management system built for grocery and retail stores.",
+      "features": [
+        "Point-of-Sale Billing & Checkout",
+        "Sinhala/English Bilingual Interface",
+        "Inventory & Stock Management",
+        "Supplier Management",
+        "Customer Management",
+        "Sales & Dashboard Reporting",
+        "Barcode Scanning Support"
+      ],
+      "techs": [
+        {
+          "name": "React",
+          "dotColor": "bg-[#61DAFB]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "TypeScript",
+          "dotColor": "bg-[#3178C6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Tailwind CSS",
+          "dotColor": "bg-[#38BDF8]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "Node.js",
+          "dotColor": "bg-[#539E43]",
+          "pillBg": "bg-emerald-50 border-emerald-200/70"
+        }
+      ],
+      "heroHeadline": "Headline",
+      "heroSubheadline": "SUBTITLE",
+      "miniAccentTitle": "Highlight",
+      "bannerImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798104287878_dee898f4.png",
+      "scenicImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798104290618_4933bd1c.png",
+      "liveUrl": "https://github.com/Kavishananjula/Smart-Pos-billing-Pos-System",
+      "codeUrl": "https://github.com",
+      "shortTitle": "Retail POS",
+      "desc2": "Built for day-to-day grocery retail operations, covering billing, stock & inventory tracking, suppliers, and sales reporting — with a fully bilingual Sinhala/English interface so cashiers and staff can work comfortably in either language.",
+      "framework": "React + TypeScript",
+      "liveDesktopImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798104279158_9a7081fe.png",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798104281355_620d8e48.png",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798104285223_c8ffbbb6.png"
+    },
+    {
+      "id": "project-1798395962680",
+      "category": "wordpress",
+      "badgeLabel": "ALUMNI ASSOCIATION PLATFORM",
+      "title": "Maris Stella College OBA Colombo Branch – Alumni Association Website",
+      "subtitle": "Subtitle",
+      "desc": "An official WordPress website for the Colombo Branch of the Maris Stella College (Negombo) Old Boys' Association, built to connect alumni, showcase the branch's history, and promote community events and projects.",
+      "features": [
+        "Alumni Membership Sign-Up",
+        "Event Calendar & Upcoming Events",
+        "News & Projects Showcase",
+        "Executive Committee & Past Presidents Pages",
+        "Photo Gallery",
+        "Sponsors Showcase",
+        "WhatsApp & Social Media Integration",
+        "Responsive Mobile-Friendly Design"
+      ],
+      "techs": [
+        {
+          "name": "Tech",
+          "dotColor": "bg-slate-500",
+          "pillBg": "bg-slate-100 border-slate-200/70"
+        }
+      ],
+      "heroHeadline": "Headline",
+      "heroSubheadline": "SUBTITLE",
+      "miniAccentTitle": "Highlight",
+      "bannerImg": "",
+      "scenicImg": "",
+      "liveUrl": "https://mscobacolombo.com/",
+      "codeUrl": "https://github.com",
+      "shortTitle": "MSC OBA Colombo",
+      "desc2": "Built with a custom Elementor-based WordPress theme featuring member membership sign-up, event calendar integration, a news & projects section, executive committee and past presidents listings, a photo gallery, sponsor showcase, and direct WhatsApp/social media integration for member engagement.",
+      "framework": "WordPress + Elementor",
+      "liveDesktopImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396257167_0a6dac04.png",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396259660_736276a7.png",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396264392_3c376ee5.png"
+    },
+    {
+      "id": "project-1798396383315",
+      "category": "wordpress",
+      "badgeLabel": "HOSPITALITY • VILLA BOOKING WEBSITE",
+      "title": "Diamond Dreams Residence Villa – Budget Stay & Booking Website",
+      "subtitle": "Subtitle",
+      "desc": "A cozy budget-stay villa website for Diamond Dreams Residence in Negombo, showcasing rooms, pricing, nearby attractions, and guest testimonials — built to help travelers near the airport and beach easily explore and book their stay.",
+      "features": [
+        "Multi-Room Showcase with Pricing & Capacity",
+        "Room Booking Inquiry (View Details)",
+        "Guest Testimonials Carousel",
+        "Nearby Attractions Guide",
+        "Airport Pickup & 24/7 Support Highlights",
+        "Responsive Mobile-Friendly Design",
+        "Contact & Booking Inquiry Form"
+      ],
+      "techs": [
+        {
+          "name": "Tech",
+          "dotColor": "bg-slate-500",
+          "pillBg": "bg-slate-100 border-slate-200/70"
+        }
+      ],
+      "heroHeadline": "Headline",
+      "heroSubheadline": "SUBTITLE",
+      "miniAccentTitle": "Highlight",
+      "bannerImg": "",
+      "scenicImg": "",
+      "liveUrl": "https://diamonddreamsresidencies.com/",
+      "codeUrl": "https://github.com",
+      "shortTitle": "Diamond Dreams Residence",
+      "desc2": "Developed with a warm, travel-friendly design featuring a multi-room booking showcase (King, Queen, Twin rooms with pricing and capacity details), guest testimonial carousel, nearby attractions guide (Negombo Beach, Lagoon, St. Sebastian's Church), and a direct contact/inquiry flow for bookings.",
+      "framework": "WordPress + Elementor",
+      "liveDesktopImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396526518_97be64ee.png"
+    },
+    {
+      "id": "grand-ocean-park-mobile",
+      "category": "mobile",
+      "badgeLabel": "MOBILE APP PROJECT",
+      "title": "Grand Ocean Park",
+      "titleAccentPrefix": "Grand",
+      "subtitle": "Restaurant Ordering & Management App",
+      "shortSubtitle": "Food Ordering App",
+      "desc": "A mobile food ordering and restaurant management app for Grand Ocean Park, supporting dine-in, takeaway, and delivery flows with real-time order tracking and backend admin services.",
+      "desc2": "Built with a React Native (Expo) mobile app, a TypeScript backend API, and a Node-based admin/restaurant management server, covering the full ordering pipeline from customer order placement to kitchen/admin fulfillment and delivery tracking.",
+      "features": [
+        "Customer Food Ordering",
+        "Dine-In Table Ordering Flow",
+        "Takeaway Ordering",
+        "Delivery Order Tracking",
+        "Restaurant & Admin Management Backend",
+        "Order & Menu Management API"
+      ],
+      "techs": [
+        {
+          "name": "React Native",
+          "dotColor": "bg-[#00D8FF]",
+          "pillBg": "bg-sky-50 border-sky-200/70"
+        },
+        {
+          "name": "Expo",
+          "dotColor": "bg-[#0f172a]",
+          "pillBg": "bg-slate-100 border-slate-200/80"
+        },
+        {
+          "name": "TypeScript",
+          "dotColor": "bg-[#3178C6]",
+          "pillBg": "bg-blue-50 border-blue-200/70"
+        },
+        {
+          "name": "Node.js",
+          "dotColor": "bg-[#539E43]",
+          "pillBg": "bg-emerald-50 border-emerald-200/70"
+        }
+      ],
+      "heroHeadline": "Order, Dine & Track",
+      "heroSubheadline": "GRAND OCEAN PARK APP",
+      "miniAccentTitle": "Live Order Tracking",
+      "bannerImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396632032_0cff33d3.jpeg",
+      "scenicImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191963682_42254426.jpeg",
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com",
+      "appIconKey": "utensils",
+      "accentGradient": "from-[#D97706] to-[#92400E]",
+      "accentText": "text-[#D97706]",
+      "mobileTags": [
+        "Delivery",
+        "Takeaway",
+        "Dine-In",
+        "Menu"
+      ],
+      "mobilePopularTitle": "Grand Oceanpark Cafe",
+      "mobileTrackTitle": "Order Tracking",
+      "mobileStatusText": "Your Order is Being Prepared!",
+      "shortTitle": "Grand Ocean Park",
+      "framework": "React Native (Expo) + TypeScript",
+      "liveDesktopImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396623754_14ab15e1.jpeg",
+      "liveTallImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191963682_42254426.jpeg",
+      "liveMobileImg": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396632032_0cff33d3.jpeg"
     }
   ],
   "latestProjects": {
@@ -587,9 +671,9 @@
           "link": "#contact",
           "iconKey": "utensils",
           "iconColor": "#F97316",
-          "screen1": "/legacy-assets/isuru-food.jpg",
-          "screen2": "/legacy-assets/isuru-food.jpg",
-          "screen3": "/legacy-assets/isuru-food.jpg"
+          "screen1": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191960837_d7752c81.jpeg",
+          "screen2": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191963682_42254426.jpeg",
+          "screen3": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191963682_42254426.jpeg"
         },
         {
           "id": "slide-bioenhance",
@@ -604,26 +688,43 @@
           "link": "#contact",
           "iconKey": "leaf",
           "iconColor": "#16A34A",
-          "screen1": "/legacy-assets/bioenhance-roots.jpg",
-          "screen2": "/legacy-assets/bioenhance-roots.jpg",
-          "screen3": "/legacy-assets/tea-hills.jpg"
+          "screen1": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194261360_1a96ca7b.jpeg",
+          "screen2": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194263518_b94710d6.jpeg",
+          "screen3": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798194265933_7f31acd5.jpeg"
         },
         {
-          "id": "slide-travel",
-          "title": "Travel Booking App",
-          "subtitle": "Tours & Hotel Reservation",
-          "description": "A travel booking app to explore tours, hotels, and holiday packages across Sri Lanka.",
+          "id": "slide-turmeric",
+          "title": "Turmeric Support",
+          "subtitle": "Crop Management App",
+          "description": "A smart crop management app for turmeric farmers with AI-powered plant disease detection.",
           "techLabels": [
-            "Flutter",
-            "Dart",
+            "React Native",
+            "SQLite",
             "Firebase"
           ],
           "link": "#contact",
-          "iconKey": "plane",
-          "iconColor": "#0284C7",
-          "screen1": "/legacy-assets/srilanka-beach-palms.jpg",
-          "screen2": "/legacy-assets/sigiriya-hero.jpg",
-          "screen3": "/legacy-assets/srilanka-beach-palms.jpg"
+          "iconKey": "package",
+          "iconColor": "#D97706",
+          "screen1": "/uploads/img_1798089168_5d9b61e4.png",
+          "screen2": "/uploads/img_1798089173_f905d2e7.png",
+          "screen3": "/uploads/img_1798089177_48cb937a.png"
+        },
+        {
+          "id": "slide-grandocean",
+          "title": "Grand Ocean Park",
+          "subtitle": "Food Ordering App",
+          "description": "A mobile food ordering and restaurant management app with dine-in, takeaway, and delivery flows.",
+          "techLabels": [
+            "React Native",
+            "Expo",
+            "TypeScript"
+          ],
+          "link": "#contact",
+          "iconKey": "utensils",
+          "iconColor": "#D97706",
+          "screen1": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396623754_14ab15e1.jpeg",
+          "screen2": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798191963682_42254426.jpeg",
+          "screen3": "https://njhqqok42ph4jjqe.public.blob.vercel-storage.com/img_1798396632032_0cff33d3.jpeg"
         }
       ]
     }
